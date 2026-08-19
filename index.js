@@ -4,9 +4,11 @@ const PORT = 3000;
 
 const app = express();
 
-app.get("/ping", (req, res) => {
+app.get("/", (req, res) => {
   res.send({
-    "message":"pong",
+    "item_category":"Mobile Phone",
+    "item_name":"Iphone 17 pro max",
+    "item_price":"120000"
     
   });
 });
